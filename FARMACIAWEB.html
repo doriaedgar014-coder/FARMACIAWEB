@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Farmacia Salud Total</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+/* Encabezado */
+header{
+    background-color: #008080;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Menú horizontal */
+nav{
+    background-color: #333;
+}
+
+nav ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+nav li{
+    float: left;
+}
+
+nav a{
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+}
+
+/* Pseudo-clase */
+nav a:hover{
+    background-color: #00a0a0;
+}
+
+/* Secciones */
+section{
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border: 2px solid #ccc;
+}
+
+/* Tabla */
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td{
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+th{
+    background-color: #008080;
+    color: white;
+}
+
+/* Menú vertical */
+.menu-vertical{
+    width: 200px;
+    border: 2px solid #008080;
+    padding: 10px;
+}
+
+.menu-vertical a{
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: black;
+}
+
+.menu-vertical a:hover{
+    background-color: #d9ffff;
+}
+
+/* Pseudo-elemento */
+h2::before{
+    content: "💊 ";
+}
+
+footer{
+    background-color: #008080;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>Farmacia Salud Total</h1>
+    <p>Tu salud es nuestra prioridad</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+    </ul>
+</nav>
+
+<section id="inicio">
+    <h2>Inicio</h2>
+
+    <img src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=800"
+         width="500">
+
+    <p>
+        Bienvenidos a Farmacia Salud Total. Contamos con medicamentos,
+        vitaminas y productos para el cuidado personal.
+    </p>
+</section>
+
+<section>
+    <h2>Menú Vertical</h2>
+
+    <div class="menu-vertical">
+        <a href="#">Medicamentos</a>
+        <a href="#">Vitaminas</a>
+        <a href="#">Cuidado Personal</a>
+        <a href="#">Primeros Auxilios</a>
+    </div>
+</section>
+
+<section id="productos">
+    <h2>Productos</h2>
+
+    <table>
+        <tr>
+            <th>Producto</th>
+            <th>Precio</th>
+            <th>Disponibilidad</th>
+        </tr>
+
+        <tr>
+            <td>Paracetamol</td>
+            <td>$45</td>
+            <td>Disponible</td>
+        </tr>
+
+        <tr>
+            <td>Ibuprofeno</td>
+            <td>$60</td>
+            <td>Disponible</td>
+        </tr>
+
+        <tr>
+            <td>Vitaminas</td>
+            <td>$120</td>
+            <td>Disponible</td>
+        </tr>
+
+        <tr>
+            <td>Jarabe para la tos</td>
+            <td>$95</td>
+            <td>Disponible</td>
+        </tr>
+    </table>
+</section>
+
+<section id="contacto">
+    <h2>Contacto</h2>
+
+    <p><strong>Dirección:</strong> Linares Nuevo Leon</p>
+    <p><strong>Teléfono:</strong> 844-123-4567</p>
+    <p><strong>Correo:</strong> contacto@farmaciasaludtotal.com</p>
+</section>
+
+<footer>
+    <p>Farmacia Salud Total © 2026</p>
+</footer>
+
+</body>
+</html>
